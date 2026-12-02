@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>777 Lucky Seven</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:#fff;
+font-family:Arial,sans-serif;line-height:1.6}
+header{padding:20px;text-align:center;
+color:#e8bd55;border-bottom:1px solid #604719}
+.hero{text-align:center;padding:65px 20px;
+background:radial-gradient(circle,#493510,#090909 70%)}
+.coin{margin:auto;width:170px;height:170px;
+border:5px solid #e8bd55;border-radius:50%;
+display:grid;place-items:center;color:#ffe6a0;
+font-size:55px;font-weight:bold;
+box-shadow:0 0 35px #d9a52c}
+h1{font-size:42px;color:#f5cf70}
+h2{color:#e8bd55}
+section{max-width:850px;margin:auto;padding:35px 22px}
+.card{background:#171717;border:1px solid #725525;
+border-radius:12px;padding:20px;margin:15px 0}
+.tag{color:#e8bd55;font-weight:bold}
+footer{text-align:center;padding:30px;color:#aaa;
+border-top:1px solid #44351c}
+a{color:#e8bd55}
+</style>
+</head>
+<body>
+<header>
+<h2>👑 777 LUCKY SEVEN</h2>
+</header>
+
+<div class="hero">
+<div class="coin">777</div>
+<h1>LUCKY SEVEN</h1>
+<p>A MEME. A SYMBOL. A COMMUNITY.</p>
+<p class="tag">EDUCATIONAL PROJECT DEMO</p>
+</div>
+
+<section>
+<h2>About 777</h2>
+<div class="card">
+<p>Welcome to 777 Lucky Seven!</p>
+<p>A luxury-inspired meme coin concept
+built around luck, creativity and internet culture.</p>
+</div>
+
+<h2>Our Identity</h2>
+<div class="card">
+<p><b>Name:</b> 777 Lucky Seven</p>
+<p><b>Ticker concept:</b> 777</p>
+<p><b>Theme:</b> Luxury Gold and Black</p>
+<p><b>Network concept:</b> Solana</p>
+</div>
+
+<h2>Project Roadmap</h2>
+<div class="card">
+<p class="tag">PHASE 1 — FOUNDATION</p>
+<p>Project identity and purpose.</p>
+</div>
+<div class="card">
+<p class="tag">PHASE 2 — BRANDING</p>
+<p>Website and visual identity.</p>
+</div>
+<div class="card">
+<p class="tag">PHASE 3 — TOKENOMICS</p>
+<p>Learn token supply, liquidity and market capitalization.</p>
+</div>
+<div class="card">
+<p class="tag">PHASE 4 — COMMUNITY</p>
+<p>Community guidelines and educational content.</p>
+</div>
+<div class="card">
+<p class="tag">PHASE 5 — SIMULATION</p>
+<p>Fictional launch and paper trading exercises.</p>
+</div>
+
+<h2>Important Notice</h2>
+<div class="card">
+<p>777 is an educational concept only.
+No real cryptocurrency has been created.
+No investment or profit is promised.
+This project has no live token or wallet connection.</p>
+</div>
+</section>
+
+<footer>
+© 2026 777 Lucky Seven | Educational Demo Only
+</footer>
+</body>
+</html>
